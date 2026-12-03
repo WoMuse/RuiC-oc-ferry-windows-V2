@@ -1,0 +1,24 @@
+node_modules/
+release/
+release*/
+.workbuddy/
+.DS_Store
+*.log
+
+# 打包产物
+*.exe
+*.zip
+*.tgz
+dist/
+
+# 应用运行时数据（api-key / status.json / probe-cache.json / 托管的 opencode.exe 等）
+data/
+
+# 部署器（tools/deployer）的构建缓存与中间产物
+__pycache__/
+*.pyc
+*.spec
+tools/deployer/build/
+# 测试脚本生成的截图
+tools/deployer/shot.png
+tools/deployer/taskbar.png
