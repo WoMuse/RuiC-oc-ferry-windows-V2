@@ -33,9 +33,9 @@
 > 本仓库：**[WoMuse/RuiC-oc-ferry-windows-V2](https://github.com/WoMuse/RuiC-oc-ferry-windows-V2)**
 >
 > 本项目继承上游 MIT 授权，原样保留 `LICENSE` 与原版权声明；与上述作者**无隶属关系**。
-> 相对上游的改动见 **[NOTICE.md](NOTICE.md)**：① 最小化到托盘 ② 退出时清理 `opencode-cli.exe` 残留
-> ③ Windows 绿色版部署脚本 ④ OpenCode V2（2.x.x）支持，V1/V2 双版本自动切换
-> ⑤ WorkBuddy / DSH 双目标写入。
+> 相对上游的改动见 **[NOTICE.md](NOTICE.md)**：
+> ① OpenCode V2（2.x.x）支持，V1/V2 双版本自动切换。
+> ② WorkBuddy / DSH 双目标写入。
 >
 > **原版及其他平台请前往上游项目获取**；本项目仅提供 Windows 构建。
 
@@ -214,7 +214,7 @@ docs/
 [MIT](LICENSE) — `Copyright (c) 2026 HRuiCcc`（原始项目作者）
 
 本项目衍生自 [HRuiCcc/RuiC-oc-ferry](https://github.com/HRuiCcc/RuiC-oc-ferry)
-与 [Chemingitch/RuiC-oc-ferry-windows](https://github.com/Chemingitch/RuiC-oc-ferry-windows)（原仓库已删除）。
+与 [Chemingitch/RuiC-oc-ferry-windows](https://github.com/Chemingitch/RuiC-oc-ferry-windows)。
 按 MIT 条款保留原始版权声明与许可全文，本项目的改动同样以 MIT 发布；改动清单见 [NOTICE.md](NOTICE.md)。
 
 ---
