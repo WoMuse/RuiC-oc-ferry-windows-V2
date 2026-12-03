@@ -5,7 +5,7 @@
 **OC Ferry V2** 是一个**独立衍生项目**，仅提供 Windows 构建。它衍生自：
 
 1. [HRuiCcc/RuiC-oc-ferry](https://github.com/HRuiCcc/RuiC-oc-ferry) —— 原始项目，MIT License，`Copyright (c) 2026 HRuiCcc`。
-2. [Chemingitch/RuiC-oc-ferry-windows](https://github.com/Chemingitch/RuiC-oc-ferry-windows) —— 基于原始项目的 Windows fork（**该仓库现已删除**），本项目继承其 Windows 侧改动。
+2. [Chemingitch/RuiC-oc-ferry-windows](https://github.com/Chemingitch/RuiC-oc-ferry-windows) —— 基于原始项目的 Windows fork，本项目继承其 Windows 侧改动。
 
 当前仓库：[WoMuse/RuiC-oc-ferry-windows-V2](https://github.com/WoMuse/RuiC-oc-ferry-windows-V2)。
 

@@ -28,7 +28,7 @@
 > **本项目是独立衍生项目**，衍生自以下两个上游：
 >
 > - [HRuiCcc/RuiC-oc-ferry](https://github.com/HRuiCcc/RuiC-oc-ferry)（原始项目，MIT，Copyright © 2026 HRuiCcc）
-> - [Chemingitch/RuiC-oc-ferry-windows](https://github.com/Chemingitch/RuiC-oc-ferry-windows)（Windows fork，原仓库已删除；本项目继承其 Windows 侧改动）
+> - [Chemingitch/RuiC-oc-ferry-windows](https://github.com/Chemingitch/RuiC-oc-ferry-windows)（本项目继承其 Windows 侧改动）
 >
 > 本仓库：**[WoMuse/RuiC-oc-ferry-windows-V2](https://github.com/WoMuse/RuiC-oc-ferry-windows-V2)**
 >
