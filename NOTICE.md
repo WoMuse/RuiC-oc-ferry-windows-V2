@@ -70,4 +70,4 @@ MIT 明确授予任何人「使用、复制、修改、合并、发布、分发�
 ## 获取原版
 
 原版及其他平台请前往 [HRuiCcc/RuiC-oc-ferry](https://github.com/HRuiCcc/RuiC-oc-ferry)。
-[Chemingitch/RuiC-oc-ferry-windows](https://github.com/Chemingitch/RuiC-oc-ferry-windows) 原仓库已删除，本项目保留其 Windows 侧改动的说明与延续。
+[Chemingitch/RuiC-oc-ferry-windows](https://github.com/Chemingitch/RuiC-oc-ferry-windows) 本项目保留其 Windows 侧改动的说明与延续。

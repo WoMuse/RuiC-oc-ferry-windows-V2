@@ -1,6 +1,6 @@
 Windows 版 **OC Ferry V2** 的两个产物：一键部署器，以及它要装的主程序载荷。
 
-- 衍生自 [HRuiCcc/RuiC-oc-ferry](https://github.com/HRuiCcc/RuiC-oc-ferry) `v0.3.0` 与 Chemingitch/RuiC-oc-ferry-windows（原仓库已删除）
+- 衍生自 [HRuiCcc/RuiC-oc-ferry](https://github.com/HRuiCcc/RuiC-oc-ferry) `v0.3.0` 与 Chemingitch/RuiC-oc-ferry-windows
 - 合入本项目的 Windows 改动：**托盘常驻、退出清理、便携数据目录、OpenCode V2 适配、WorkBuddy / DSH 双目标写入**
 - 桌面快捷方式名为 **OC Ferry V2**
 
